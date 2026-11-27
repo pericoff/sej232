@@ -260,7 +260,73 @@ body:has(.hero-grid) .hero::before,body:has(.hero-grid) .hero::after{display:non
 #resultados .pub-year{font-size:.8rem;font-weight:700}
 #marketing .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 @media(max-width:720px){#resultados .pub-list,#marketing .cards{grid-template-columns:1fr!important}}
-</style></head><body><header class="institutional-header"><div class="wrap institutional-header-inner">
+</style>
+<style id="sej232-design-opcion-c">
+
+/* SEJ-232 · opción C: paleta oficial UJA y presentación editorial */
+:root{--uja-green:#006D38;--uja-dark:#004921;--uja-light:#00A65D;--uja-blue:#205383;--uja-gold:#A68508;--uja-burgundy:#822633;--uja-slate:#636466;--uja-ink:#231F20}
+body{color:var(--uja-ink)}
+.institutional-header{border-bottom:3px solid var(--uja-green)!important;background:#fff!important}
+.institutional-header .doc-header-brand strong{color:var(--uja-green)!important}
+.institutional-header nav a{transition:color .2s ease,box-shadow .2s ease}
+.institutional-header nav a:hover,.institutional-header nav a:focus-visible{color:var(--uja-blue)!important}
+:where(a,button,select,summary):focus-visible{outline:3px solid var(--uja-blue);outline-offset:3px}
+.uja-institutional-footer{border-top:5px solid var(--uja-gold)!important}
+.uja-institutional-footer a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Portada: secciones cromáticas diferenciadas */
+.new-hero{background:#004921!important}
+.new-hero .hero-editorial{background:#004921!important}
+.new-hero .hero-overline,.new-hero .hero-uni{color:#fff!important}
+.new-hero .hero-editorial h1{color:#fff!important}
+.new-hero .hero-editorial-sub{color:#e5f3ed!important}
+.new-hero .hero-button{background:#fff!important;color:#004921!important;border:1px solid #fff!important}
+.new-hero .hero-button:hover{background:#f1e8c6!important;color:#231F20!important}
+.new-hero .hero-gallery img{object-fit:cover}
+.startup-forward{background:#205383!important}
+.startup-forward h2,.startup-forward p,.startup-forward .eyebrow{color:#fff!important}
+.startup-forward .startup-forward-cta{background:#fff!important;color:#205383!important}
+.homepage-numbers{background:#f3f6f7!important;border-bottom:1px solid #d5dee3!important}
+.homepage-numbers .hero-metrics strong{color:#205383!important}
+#grupo{background:#fff!important}
+#lineas{background:#edf3f8!important}
+#lineas .eyebrow,#resultados .eyebrow{color:#205383!important}
+#lineas .cards{gap:16px!important;border:0!important}
+#lineas .cards .card{background:#fff!important;border:1px solid #d4e0e9!important;border-top:5px solid #205383!important;border-radius:8px!important;padding:22px!important}
+#lineas .cards .card:nth-child(3n + 2){border-top-color:#A68508!important}
+#lineas .cards .card:nth-child(3n){border-top-color:#822633!important}
+#lineas .cards .card .num{color:#205383!important}
+#equipo{background:#fff!important}
+#resultados{background:#f4f6f7!important}
+#resultados .publication{border-left:4px solid #205383!important;background:#fff!important}
+#resultados .publication:nth-child(3n + 2){border-left-color:#A68508!important}
+#resultados .publication:nth-child(3n){border-left-color:#822633!important}
+#resultados .pub-year{color:#205383!important}
+#resultados .publication h3{color:#231F20!important}
+#resultados .publication a{color:#205383!important}
+#proyectos{background:#fff!important}
+#proyectos .eyebrow{color:#A68508!important}
+#proyectos .cards{gap:16px!important;border:0!important}
+#proyectos .cards .card{background:#fcfbf7!important;border:1px solid #e7dfc5!important;border-top:4px solid #A68508!important;border-radius:8px!important;padding:22px!important}
+#marketing{background:#fbf4f5!important}
+#marketing .eyebrow{color:#822633!important}
+#marketing .cards{gap:14px!important;border:0!important}
+#marketing .cards .card{background:#fff!important;border:1px solid #ead9dd!important;border-left:4px solid #822633!important;border-radius:8px!important;padding:20px!important}
+#marketing .cards .card .num{color:#822633!important}
+#marketing .marketing-cta{background:#822633!important;color:#fff!important;border-radius:8px!important}
+#marketing .marketing-cta p{color:#fff!important}
+#galeria{background:#fff!important}
+#galeria .eyebrow{color:#205383!important}
+#galeria .gallery-grid{gap:16px}
+#galeria .gallery-photo{border-radius:8px!important;box-shadow:0 2px 12px #231f2017!important}
+#galeria .gallery-photo figcaption{background:linear-gradient(transparent,#231f20df)!important}
+#contacto{background:#004921!important}
+@media(max-width:720px){#lineas .cards,#proyectos .cards,#marketing .cards,#resultados .pub-list{grid-template-columns:1fr!important}}
+
+</style>
+</head><body><header class="institutional-header"><div class="wrap institutional-header-inner">
 <a aria-label="Universidad de Jaén, web oficial" class="uja-header-link" href="https://www.ujaen.es/" rel="noopener noreferrer" target="_blank"><img alt="UJA · Universidad de Jaén" src="assets/logo-uja.png"/></a>
 <a class="doc-header-brand" href="#inicio"><span data-en="Research Group SEJ-232" data-es="Grupo de Investigación SEJ-232">Grupo de Investigación SEJ-232</span><strong>DOC</strong><img alt="Emblema DOC" src="assets/logo-doc-icon.png"/></a>
 <nav aria-label="Navegación principal">

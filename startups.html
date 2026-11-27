@@ -255,7 +255,58 @@ body:has(.hero-grid) .hero::before,body:has(.hero-grid) .hero::after{display:non
 @media(max-width:850px){.new-hero-frame,.hero-grid{grid-template-columns:1fr!important}.hero-photo-area{padding:0 0 35px!important}.new-hero .hero-gallery,.new-hero .hero-slides{min-height:370px!important}.hero-editorial{padding:45px 0 22px!important}.hero-copy{padding:45px 0 10px!important}.hero-art{padding:0 0 45px!important}.hero-art .photo{height:390px!important}.startup-forward-grid{grid-template-columns:1fr!important}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:590px){.wrap{padding-left:20px!important;padding-right:20px!important}.institutional-header .uja-header-link img{width:160px}.institutional-header .doc-header-brand{border:0!important;padding-left:0!important}.institutional-header nav{gap:11px!important}.section{padding:65px 0!important}.cards,.services,.process,.team-grid,.outcome-grid{grid-template-columns:1fr!important}.hero-editorial h1{font-size:2.6rem!important}.hero h1{font-size:2.75rem!important}.hero-art .photo{height:300px!important}.new-hero .hero-gallery,.new-hero .hero-slides{min-height:295px!important}.metric-strip{grid-template-columns:repeat(3,minmax(0,1fr))!important}.metric span{font-size:.58rem!important}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head>
+</style>
+<style id="sej232-design-opcion-c">
+
+/* SEJ-232 · opción C: paleta oficial UJA y presentación editorial */
+:root{--uja-green:#006D38;--uja-dark:#004921;--uja-light:#00A65D;--uja-blue:#205383;--uja-gold:#A68508;--uja-burgundy:#822633;--uja-slate:#636466;--uja-ink:#231F20}
+body{color:var(--uja-ink)}
+.institutional-header{border-bottom:3px solid var(--uja-green)!important;background:#fff!important}
+.institutional-header .doc-header-brand strong{color:var(--uja-green)!important}
+.institutional-header nav a{transition:color .2s ease,box-shadow .2s ease}
+.institutional-header nav a:hover,.institutional-header nav a:focus-visible{color:var(--uja-blue)!important}
+:where(a,button,select,summary):focus-visible{outline:3px solid var(--uja-blue);outline-offset:3px}
+.uja-institutional-footer{border-top:5px solid var(--uja-gold)!important}
+.uja-institutional-footer a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Startups: más contraste y jerarquía visual */
+.hero{background:#004921!important}
+.hero h1,.hero .eyebrow{color:#fff!important}
+.hero .hero-lead{color:#e8f3ed!important}
+.hero .hero-art img,.hero .hero-photo-area img{object-fit:cover}
+.hero .metric-strip{border-color:#b8cfbf!important}
+.industry-showcase{background:#edf3f8!important}
+.industry-showcase h2{color:#205383!important}
+.industry-showcase .eyebrow,.industry-showcase .section-label{color:#205383!important}
+.industry-showcase img{border-radius:8px!important}
+.knowledge-path{background:#fbf4f5!important}
+.knowledge-path h2{color:#822633!important}
+.knowledge-path .eyebrow,.knowledge-path .section-label{color:#822633!important}
+.knowledge-path img{border-radius:8px!important}
+#servicios{background:#fff!important}
+#servicios .eyebrow,#servicios .section-label{color:#205383!important}
+#servicios .services{gap:14px!important;border:0!important}
+#servicios .services > *{border:1px solid #d7e2e9!important;border-top:4px solid #205383!important;background:#fff!important;border-radius:8px!important;padding:20px!important}
+#servicios .services > :nth-child(3n + 2){border-top-color:#A68508!important}
+#servicios .services > :nth-child(3n){border-top-color:#822633!important}
+#metodo{background:#f8f4e9!important}
+#metodo .eyebrow,#metodo .section-label{color:#806706!important}
+#metodo .process{gap:14px!important;border:0!important}
+#metodo .process > *{background:#fff!important;border:1px solid #e7dec0!important;border-top:4px solid #A68508!important;border-radius:8px!important;padding:18px!important}
+#entregables{background:#edf3f8!important}
+#entregables .eyebrow,#entregables .section-label{color:#205383!important}
+#entregables .outcome-grid{gap:14px!important}
+#entregables .outcome-grid > *{background:#fff!important;border:1px solid #d7e2e9!important;border-radius:8px!important;padding:18px!important}
+#preguntas{background:#fff!important}
+#preguntas .eyebrow,#preguntas .section-label{color:#822633!important}
+#contacto{background:#004921!important;color:#fff!important}
+#contacto h2,#contacto p{color:#fff!important}
+@media(max-width:720px){#servicios .services,#metodo .process,#entregables .outcome-grid{grid-template-columns:1fr!important}}
+
+</style>
+</head>
 <body>
 <header class="institutional-header"><div class="wrap institutional-header-inner">
 <a aria-label="Universidad de Jaén, web oficial" class="uja-header-link" href="https://www.ujaen.es/" rel="noopener noreferrer" target="_blank"><img alt="UJA · Universidad de Jaén" src="assets/logo-uja.png"/></a>
